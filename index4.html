@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>D</title>
-    <link rel="stylesheet" href="CSS/style1.css">
+    <title>Login - Lord</title>
+<link rel="stylesheet" href="CSS/style1.css">
 </head>
 
 <body>
@@ -25,32 +25,63 @@
 
     <main class="dashboard">
 
-    <!-- BARRA LATERAL -->
-    <aside class="sidebar">
-    <h3 id="myHome">Mi hogar</h3>
-    <ul>
-        <li><a href="#">🏠 Grupo</a></li>
-        <li><a href="#">🧹 Tareas</a></li>
-        <li><a href="#">🧴 Inventario</a></li>
-        <li><a href="#">👥 Miembros</a></li>
-        <li><a href="#">⭐ Evaluaciones</a></li>
-        </ul>
-        <p>Selecciona una opción del menú para empezar.</p> <br>
-        <label for="city">Ciudad</label>
+        <aside class="sidebar">
+
+            <h3 id="myHome">Mi hogar</h3>
+
+            <nav>
+                <ul>
+                    <li><a href="#grupo">🏠 Grupo</a></li>
+                    <li><a href="#tareas">🧹 Tareas</a></li>
+                    <li><a href="#miembros">👥 Miembros</a></li>
+                </ul>
+            </nav>
+
+            <p>Selecciona una opción del menú para empezar.</p>
+
+        </aside>
+
+            <fieldset>
+            <legend><h2>Crear grupo</h2></legend>
+            <section class="contenido">
+
+                <section id="grupo" class="panel">
+                
+
+                <label>Nombre del grupo</label>
+                <input type="text">
+
+                <label>Personas en casa</label>
+                <input type="number">
+
+                <button>Crear grupo</button>
+                </section>
 
 
-        <input list="tareas" id="" name="city" placeholder="Escribe una ciudad">
+                <label>Enlace Grupo</label>
+                <input type="text" value="URL GRUPO">
+            </fieldset>
+            <fieldset>
+                <legend><h2>Miembros del hogar</h2></legend>
+                <section id="miembros" class="panel">
+                <article class="member-card">👨 Padre</article>
+                <article class="member-card">👩 Madre</article>
+                <article class="member-card">👧 Hija</article>
+                </section>
+                </fieldset>
+                <fieldset>
+                <legend><h2>Crear tarea</h2></legend>
 
-            <datalist id="cities">
-                <option value="Bilbao">
-                <option value="Madrid">
-                <option value="Barcelona">
-                <option value="Valencia">
-            </datalist>
-    </aside>
-
-    
-
+                <section id="tareas" class="panel">
+                <label>Zona</label>
+                <select>
+                    <option>Cocina</option>
+                    <option>Sala</option>
+                    <option>Baño</option>
+                    <option>Comedor</option>
+                </select>
+            </section>
+            </fieldset>
     </main>
 
     <footer class="footer">

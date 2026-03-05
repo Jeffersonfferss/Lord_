@@ -1,215 +1,210 @@
+/* 
+RESET
+ */
 
-    /* =========================
-    RESET BÁSICO
-========================= */
-* {
-    box-sizing: border-box;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-html, body {
-    margin: 0;
-    padding: 0;
-    height: 100%;
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:#faf7f3;
+    font-family:'Courier Prime', monospace;
+    color:#444;
 }
 
-/* =========================
-    BODY
-========================= */
-body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+/* 
+HEADER
+*/
 
-    background-color: #faf7f3;
-    font-family: 'Courier Prime', monospace;
-    color: #444;
+header{
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    padding:16px 20px;
 
-    /* Imagen de fondo decorativa */
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 500px;
-    }
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
 
-
-
-/* =========================
-    HEADER
-========================= */
-    header {
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
-
-    padding: 16px 32px;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    
-    background-color: #fff;
-    border-bottom: 1px solid #eee;
-    }
-    
-
-    .logo {
-    width: 120px;
-    height: auto;
-    }
-
-    .nav a {
-    margin-left: 24px;
-    color: #894646;
-    font-weight: 500;
-    }
-
-    .nav a:hover {
-    color: #4a617f;
-    }
-
-    nav a {
-    text-decoration: none;
-    color: #ff6b6b;
-    margin: 0 10px;
-    font-weight: bold;  
-    }
-
-    nav a:last-child {
-    color: #ff6b6b;
-    }
-
-
-/* ========================= 
-    MAIN
-========================= */
-main {
-    flex: 1;
-
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #894646;
-    }
-
-
-
-/* =========================
-    FONFDO MAIN 
-=========================*/
-    .fondo{
-    flex: 1;
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #894646;
-    }
-    
-/* =========================
-    FORMULARIO
-========================= */
-.form-container {
-    width: 100%;
-    max-width: 420px;
-
-    padding: 30px 40px;
-    text-align: center;
-    
+    background:white;
+    border-bottom:1px solid #eee;
 }
 
-    input {
-    width: 100%;
-    margin-bottom: 10px;
-
-    border: 1px solid #f7f7f7;
-    border-radius: 8px;
-    padding: 8px 10px;
-
-    font-size: 14px;
-    outline: none;
+.logo{
+    width:110px;
 }
 
-    input:focus {
-    border-color: #ff6b6b;
-    }
+.nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#894646;
+    font-weight:600;
+}
 
-    .submit-btn a {
-        color: #894646;
-    }
+.nav a:hover{
+    color:#4a617f;
+}
 
-    .login-link a {
-        color: #894646;
-    }
-/* =========================
-    FOOTER
-========================= */
-    footer {
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    
-    flex-direction: column;
-    background-color: #fff;
-    border-bottom: 1px solid #ffffff;
-    }
-    
+/*
+MAIN
+ */
 
-    .footer a {
-    margin-left: 24px;
-    color: #894646;
-    font-weight: 500;
-    }
+main{
+    flex:1;
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
 
-    .footer a:hover {
-    color: #4a617f;
-    }
+/* 
+IMAGEN INICIO
+*/
 
-    footer a {
-    text-decoration: none;
-    margin: 0 0px;
-    font-weight: bold;
-    }
+.imguno{
+    width:100%;
+    margin-bottom:40px;
+}
 
+/*
+SECCION FEATURES
+*/
 
-    footer a:last-child {
-    color: #894646;
-    }
-    footer p {
-        margin-bottom: 4px;
-        text-align: center;
-    }
+.features{
+    text-align:center;
+}
 
+.features h2{
+    margin-bottom:20px;
+}
 
-/* =========================
-    ENCABEZADOS 
-========================= */
+.discucion{
+    line-height:1.6;
+}
 
-    #myHome {
-    text-align: center;
-    }
+/* 
+FORMULARIOS
+*/
 
+.form-container{
+    max-width:400px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:10px;
+    border:1px solid #eee;
+}
 
-/* =========================
-    IMAGEN INICIO
-========================= */
+.form-group{
+    margin-bottom:15px;
+}
 
-    .imguno {
-    width: 100%;   
-    justify-self: unset;;    
-    }
+input{
+    width:100%;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ddd;
+}
 
-    @media (max-width: 768px) {
+input:focus{
+    border-color:#894646;
+    outline:none;
+}
 
-    .imagen-hero {
-    height: 40vh;          /* menos altura en móvil */
-    object-position: top; /* prioriza la parte superior */
-    }
-    }
+.submit-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    margin-top:10px;
+    background:#894646;
+    color:white;
+    cursor:pointer;
+}
+
+.submit-btn:hover{
+    background:#6f3434;
+}
+
+.login{
+    margin-top:15px;
+    text-align:center;
+}
+
+.login a{
+    color:#894646;
+}
+
+/*
+FOOTER
+ */
+
+footer{
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+    text-align:center;
+    background:white;
+}
+
+footer a{
+    text-decoration:none;
+    color:#894646;
+}
+
+footer a:hover{
+    color:#4a617f;
+}
+
+/* 
+DASHBOARD
+*/
+
+.dashboard{
+    display:flex;
+    gap:40px;
+}
+
+.sidebar{
+    width:200px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin:10px 0;
+}
+
+.sidebar a{
+    text-decoration:none;
+    color:#894646;
+}
+
+/* 
+RESPONSIVE
+*/
+
+@media (max-width:768px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+.dashboard{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+}
+
+}
